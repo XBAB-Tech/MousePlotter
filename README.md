@@ -1,3 +1,5 @@
+[![Download Windows / Linux](https://img.shields.io/badge/Download-Windows%20%2F%20Linux-0078D4?style=for-the-badge)](https://github.com/XBAB-Tech/MousePlotter/releases/latest) [![Download Standalone ISO](https://img.shields.io/badge/Download-Standalone%20ISO-64748B?style=for-the-badge)](https://github.com/XBAB-Tech/MousePlotter-Live/releases/latest)
+
 # MousePlotter
 
 Records raw mouse input and plots it, for checking polling rate, jitter, and
